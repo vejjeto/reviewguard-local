@@ -2,6 +2,8 @@
 
 [![CI](https://github.com/vejjeto/reviewguard-local/actions/workflows/ci.yml/badge.svg)](https://github.com/vejjeto/reviewguard-local/actions/workflows/ci.yml)
 
+![Vista previa de ReviewGuard Local en modo oscuro](./docs/preview.png)
+
 **Piloto automático de reseñas Google, filtro ético de feedback, pósters QR imprimibles y bandeja de resolución privada para negocios locales.**
 
 ReviewGuard Local ayuda a cafeterías, clínicas, restaurantes y talleres a multiplicar sus reseñas de 5 estrellas en Google Maps sin perder clientes insatisfechos: cuando un visitante califica con **4–5★**, recibe un acceso directo a Google Maps con un borrador copiable; cuando califica con **1–3★**, se abre un ticket privado inmediato para que gerencia resuelva el problema el mismo día (manteniendo siempre un enlace transparente a Google para respetar sus políticas anti-coerción).

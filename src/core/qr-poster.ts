@@ -39,7 +39,10 @@ export async function generateQrPosterSvg(
     : "#10b981";
   const safeName = escapeXml(options.businessName.trim().slice(0, 42));
   const safeCategory = escapeXml(
-    (options.category ?? "Experiencias Verificadas").trim().slice(0, 44),
+    (options.category ?? "Experiencias Verificadas")
+      .trim()
+      .slice(0, 44)
+      .toUpperCase(),
   );
   const safeUrlLabel = escapeXml(
     options.targetUrl.replace(/^https?:\/\//, "").slice(0, 52),
@@ -81,7 +84,7 @@ export async function generateQrPosterSvg(
 
   <!-- Branded Header -->
   <path d="M16 42a26 26 0 0 1 26-26h516a26 26 0 0 1 26 26v142H16z" fill="url(#rg-header)"/>
-  <text x="300" y="72" text-anchor="middle" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" letter-spacing="2.4" fill="#ffffff" fill-opacity="0.88">${safeCategory.toUpperCase()}</text>
+  <text x="300" y="72" text-anchor="middle" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" letter-spacing="2.4" fill="#ffffff" fill-opacity="0.88">${safeCategory}</text>
   <text x="300" y="122" text-anchor="middle" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="30" font-weight="800" fill="#ffffff">${safeName}</text>
   <text x="300" y="156" text-anchor="middle" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="15" font-weight="500" fill="#ffffff" fill-opacity="0.92">Tu opinión nos ayuda a mejorar cada día</text>
 
